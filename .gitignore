@@ -1,0 +1,13 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Local secrets and scratch
+*.secret
+*.clixml
+*.log
+*.bak
+scratch/
