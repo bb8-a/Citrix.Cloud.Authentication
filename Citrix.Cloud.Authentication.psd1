@@ -1,4 +1,3 @@
-# SPDX-License-Identifier: MIT
 # Copyright (c) 2024-2026 Oort Cloud Systems. See LICENSE in the repository root.
 # Not affiliated with or endorsed by Cloud Software Group or Citrix.
 @{
