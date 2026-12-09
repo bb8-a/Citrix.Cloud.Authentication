@@ -3,7 +3,7 @@
     Description: Cross-platform (Windows PowerShell 5.1, and PowerShell 7 on Windows, macOS and Linux) module for authenticating to the Citrix Cloud REST APIs using a service principal (OAuth 2.0 client credentials grant). 
                  The other Citrix.Cloud component modules list this module under RequiredModules and call Get-CitrixAuthHeader / Get-CitrixCloudSession to reuse the session. The session itself is NOT kept in script
                  scope. It is parked in the AppDomain under this key (see priv_Get/Set-CitrixCloudSessionState) so it survives Import-Module -Force and is shared by every runspace in the process. Never Global.
-    Security amd privacy notes:
+    Security and privacy notes:
         - Token and credential protection. The Citrix Cloud bearer token is held in memory as a SecureString for the lifetime of the session. It is never written to disk.
         - Windows (PowerShell 5.1 and 7): SecureString contents are encrypted in memory using DPAPI.
         - macOS and Linux: .NET does not encrypt SecureString in memory. It prevents accidental exposure in logs, transcripts and output, but it is NOT protection against memory inspection, core dumps, swap, or a user with root or debugger access to the process.
