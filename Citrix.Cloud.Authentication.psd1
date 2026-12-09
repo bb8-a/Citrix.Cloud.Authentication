@@ -1,5 +1,3 @@
-# Copyright (c) 2024-2026 Oort Cloud Systems. See LICENSE in the repository root.
-# Not affiliated with or endorsed by Cloud Software Group or Citrix.
 @{
     # Script module file associated with this manifest
     RootModule = 'Citrix.Cloud.Authentication.psm1'
@@ -23,7 +21,7 @@
     Copyright = '(c) 2024-2026 Oort Cloud Systems. All rights reserved. Licensed under the MIT License.'
 
     # Description of the functionality provided by this module
-    Description = 'Authenticates to the Citrix Cloud REST APIs with a service principal (OAuth 2.0 client credentials) and shares the resulting session with other Citrix.Cloud component modules. Not affiliated with or endorsed by Cloud Software Group or Citrix.'
+    Description = 'Authenticates to the Citrix Cloud REST APIs with a service principal (OAuth 2.0 client credentials) and shares the resulting session with other Citrix.Cloud component modules.'
 
     # Minimum version of the PowerShell engine required by this module
     PowerShellVersion = '5.1'

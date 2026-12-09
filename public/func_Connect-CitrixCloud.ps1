@@ -64,7 +64,6 @@ function Connect-CitrixCloud
         System.Management.Automation.PSCustomObject when -PassThru is used.
 
     .NOTES
-        Copyright (c) 2024-2026 Oort Cloud Systems. All rights reserved.
         Licensed under the MIT License; see the LICENSE file in the repository root.
         Not affiliated with or endorsed by Cloud Software Group or Citrix.
 
@@ -87,7 +86,6 @@ function Connect-CitrixCloud
         [Parameter(Mandatory, Position = 0, ValueFromPipelineByPropertyName)]
         [ValidatePattern('^[A-Za-z0-9_-]+$')]
         [string]$CustomerId,
-        # UserName = Client ID, Password = Client Secret
         [Parameter(Mandatory, Position = 1)]
         [ValidateNotNull()]
         [pscredential]$Credential,
@@ -148,8 +146,6 @@ function Connect-CitrixCloud
             {
                 $credentialToKeep = $Credential
             }
-            # Replacing an existing session is allowed (reconnect / switch tenant). Publish the new session first, then release the
-            # old token, so a concurrent reader in another runspace never sees a disposed token.
             $previousSession = Get-CitrixCloudSessionState
             $session = [hashtable]::Synchronized(@{
                 CustomerId = $CustomerId
