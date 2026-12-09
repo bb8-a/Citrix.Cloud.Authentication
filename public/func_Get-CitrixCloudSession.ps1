@@ -24,7 +24,6 @@ function Get-CitrixCloudSession
 
     .NOTES
         Licensed under the MIT License; see the LICENSE file in the repository root.
-        Not affiliated with or endorsed by Cloud Software Group or Citrix.
 
     .LINK
         Connect-CitrixCloud
